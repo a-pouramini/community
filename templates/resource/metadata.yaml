@@ -1,0 +1,20 @@
+# Illustrative descriptor. Not an approved sync/API schema.
+schema_version: "draft-0.1"
+id: example-resource
+type: skill
+title:
+  fa: "عنوان نمونه"
+  en: "Example resource"
+summary:
+  fa: "توضیح کوتاه"
+  en: "Short description"
+version: "0.1.0"
+language: fa
+authors: []
+source:
+  kind: repository
+  path: skills/example-resource
+license: null # Set only when verified or granted by the rights holder.
+tags: []
+dependencies: []
+entrypoint: SKILL.md
