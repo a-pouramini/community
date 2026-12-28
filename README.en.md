@@ -2,6 +2,12 @@
 
 **I am an Assistant Builder.**
 
+**Official website: [dastyarsaz.ir](https://dastyarsaz.ir/)**
+
+The contents of this repository, including assistants, skills, shared knowledge, tools, project introductions, articles, tutorials and news, are intended for publication on the [Dastyarsaz website](https://dastyarsaz.ir/) following review and publication approval. Repository integration and automatic publication are still being prepared.
+
+[X](https://x.com/dastyarsaz) · [Instagram](https://www.instagram.com/dastyarsaz/) · [Telegram](https://t.me/dastyar_saz) · [YouTube](https://www.youtube.com/@dastyarsaz) · [Aparat](https://www.aparat.com/dastyarsaz) · [LinkedIn](https://www.linkedin.com/company/dastyarsaz/) · [GitHub](https://github.com/dastyarsaz)
+
 [فارسی](README.md) · [Contributing](CONTRIBUTING.en.md) · [Architecture](docs/architecture.md)
 
 Dastyarsaz is building a community for creating, sharing and improving AI assistants, reusable skills, shared knowledge, tools and educational resources, with an emphasis on Persian-language resources. Developers, teachers, researchers, domain experts and writers are welcome to help.
