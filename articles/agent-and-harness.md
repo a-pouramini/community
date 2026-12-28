@@ -1,12 +1,23 @@
 ---
-title: "مدل زبانی، عامل و Harness چه تفاوتی دارند؟"
+title: "مدل زبانی، عامل و مهار (هارنس) چه تفاوتی دارند؟"
 summary: "چرا کیفیت یک عامل فقط به مدل زبانی بستگی ندارد و محیط اجرا چه نقشی دارد؟"
-published: "2026-12-27"
 category: "مبانی عامل هوشمند"
+tags:
+  - "عامل هوشمند"
+  - "Harness"
+published: "2026-12-27"
+featured: false
+sources:
+  - label: "Harness Leaderboard"
+    url: "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+  - label: "مستندات OpenCode"
+    url: "https://opencode.ai/docs/"
+  - label: "Agent Skills"
+    url: "https://agentskills.io/"
+related:
+  - "skill-tool-agent"
+  - "what-is-an-ai-assistant"
 kind: "article"
-tags: ["عامل هوشمند", "Harness"]
-related: ["skill-tool-agent", "what-is-an-ai-assistant"]
-sources: [{"label": "Harness Leaderboard", "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"}, {"label": "مستندات OpenCode", "url": "https://opencode.ai/docs/"}, {"label": "Agent Skills", "url": "https://agentskills.io/"}]
 ---
 
 مدل زبانی متن تولید می‌کند و می‌تواند تصمیم پیشنهادی بدهد، اما برای خواندن فایل، اجرای یک محاسبه یا ادامه دادن کار در چند مرحله به محیط اجرا نیاز دارد. چنین محیطی ابزارها، وضعیت اجرا، پیام‌های مدل و کنترل دسترسی را هماهنگ می‌کند.
